@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Ledger — Privacy Policy (Draft)</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    body { max-width: 900px; margin: 2rem auto; padding: 0 1.25rem 3rem; line-height: 1.7; color: #242424; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; }
+    .notice { padding: 1rem; border: 1px solid #b7791f; border-radius: 12px; background: #fff8e8; }
+    .meta { color: #555; }
+    a { color: #145db5; }
+  </style>
+</head>
+<body>
+  <p><a href="../index.html">Legal documents home</a></p>
+  <h1>Travel Ledger Privacy Policy</h1>
+  <p class="meta">Developer: Kevin Wang · Contact: <a href="mailto:mytraveledger@gmail.com">mytraveledger@gmail.com</a></p>
+  <p class="meta">Status: Draft for review · Prepared: 15 December 2026 · Effective date: To be set before publication</p>
+  <div class="notice"><strong>Important — not for publication yet.</strong> This is a working draft. The app's release build, permissions, dependencies, backup/export behavior, and Gemini API data flow must be audited before this policy is made effective or submitted to Google Play. Confirm or remove every conditional item below against the actual release version.</div>
+
+  <h2>1. Who we are</h2>
+  <p>Travel Ledger is a personal travel expense-recording application developed and published by Kevin Wang (“we”, “us”, or “our”). For privacy questions, contact <a href="mailto:mytraveledger@gmail.com">mytraveledger@gmail.com</a>.</p>
+
+  <h2>2. Information handled by the app</h2>
+  <p>Travel Ledger is designed primarily for local record keeping. Depending on the features you use, information entered or stored in the app may include trip names and dates, expense amounts and currencies, categories, notes, budgets, exchange-rate information, receipt images, receipt-item descriptions, refund details, app settings, and other travel records you choose to provide.</p>
+  <p>Do not enter information about other people unless you have an appropriate reason and authority to do so. Avoid including sensitive personal information in receipt images or notes unless it is necessary for your use of the app.</p>
+
+  <h2>3. Local storage and permissions</h2>
+  <p>Travel records are stored on your device for the app's local-first functions. The app may request access to the camera or photos/media/files when you choose to capture or select a receipt. The exact Android permission names and image-storage locations must be confirmed for the release build.</p>
+  <p>Receipt images may be stored separately from structured trip and expense records. The app's backup/export functions may not include receipt image files. This behavior must be checked against the version you install.</p>
+
+  <h2>4. Optional Gemini receipt recognition</h2>
+  <p>If you choose to use the optional Gemini-powered receipt recognition feature, the receipt image and/or information extracted from it may be transmitted to Google using the Gemini API. The feature is intended to help extract receipt details; it is not required for ordinary manual expense recording.</p>
+  <p>You may be asked to provide your own Google/Gemini API key. Your key is used to authenticate requests for this optional feature. The exact method and location used to store the key on your device must be verified before publication. Do not share your API key with anyone.</p>
+  <p>Google processes information sent to the Gemini API under the terms and privacy notices applicable to the service and your account or API usage tier. Google's terms may distinguish unpaid and paid services, including how submitted prompts, images, and responses are handled. Review the current <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a> before using the feature. Do not submit sensitive, confidential, or highly personal information through an unpaid service.</p>
+  <p>Before this policy is finalized, the developer must verify the applicable Gemini service eligibility, data handling tier, API request contents, retention behavior, and any in-app disclosure/consent shown before an upload. The app must clearly explain the transfer and obtain any consent required by applicable law before sending receipt content to Google.</p>
+
+  <h2>5. Backup and export</h2>
+  <p>The app provides local data backup/restore and CSV/Excel export features. You choose whether and where to save exported files. Files saved through Android's file picker or another user-selected destination are subject to the storage provider's terms and privacy practices.</p>
+  <p>The current design excludes receipt image files from the JSON data backup. Confirm the exact contents of each backup/export format for the release version. You are responsible for keeping copies of exported files in a secure location.</p>
+
+  <h2>6. Recipients and international processing</h2>
+  <p>We do not intentionally receive your locally stored travel records unless you choose a feature or process that sends information outside your device. If you use Gemini receipt recognition, the relevant image or extracted content is sent to Google for processing. Google may process it in locations outside Taiwan, subject to Google's applicable terms and privacy practices.</p>
+  <p>Any other network services, SDKs, crash reporting, analytics, advertising libraries, or third-party processors included in the release build must be identified here before publication. No statement that the app has no analytics, advertising, or other third-party data sharing should be relied upon until that audit is complete.</p>
+
+  <h2>7. Retention and deletion</h2>
+  <p>Information stored locally remains on your device until you delete it using available app/device controls or uninstall the app. Uninstalling may remove app-private data, but it may not remove files you previously exported or saved elsewhere. The exact deletion behavior, including receipt-image cleanup and Android backup behavior, must be verified for the release build.</p>
+  <p>Copies you export are outside the app's direct control. You must delete those copies from the destination where you saved them if you no longer want to retain them.</p>
+
+  <h2>8. Your privacy rights and contact</h2>
+  <p>Depending on applicable law, you may have rights to ask whether personal data is held, request access or copies, request correction, request cessation of processing or use, or request deletion. Because most records are designed to remain on your device, you can also manage or delete them using the app and your device. Contact <a href="mailto:mytraveledger@gmail.com">mytraveledger@gmail.com</a> for privacy requests or questions.</p>
+
+  <h2>9. Security</h2>
+  <p>We use reasonable measures appropriate to the app's design, but no device, file, or transmission method can be guaranteed to be completely secure. Protect your device, screen lock, exported files, and API key. Avoid sharing backups or receipts through destinations you do not trust.</p>
+
+  <h2>10. Children</h2>
+  <p>Travel Ledger is not designed specifically for children. If you believe a child has provided personal information in a way that raises a privacy concern, contact us.</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>We may update this policy when the app's features, services, or legal requirements change. The published policy will show its effective or revision date. Material changes should also be communicated through an appropriate app or release notice.</p>
+
+  <h2>12. Contact</h2>
+  <p>Kevin Wang<br>Email: <a href="mailto:mytraveledger@gmail.com">mytraveledger@gmail.com</a></p>
+
+  <hr>
+  <h1>Travel Ledger 隱私權政策（繁體中文草稿）</h1>
+  <p class="meta">開發者：Kevin Wang · 聯絡信箱：<a href="mailto:mytraveledger@gmail.com">mytraveledger@gmail.com</a></p>
+  <p class="meta">狀態：審閱草稿 · 編製日期：2026 年 12 月 15 日 · 生效日期：正式發布前設定</p>
+  <div class="notice"><strong>重要：目前不可直接發布。</strong> 本文件仍為工作草稿。正式發布前，必須檢查實際發行版本、權限、相依套件、備份／匯出行為及 Gemini API 資料傳輸流程，並確認以下內容均符合實際功能。</div>
+
+  <h2>1. 開發者與聯絡方式</h2>
+  <p>Travel Ledger 是由 Kevin Wang（以下稱「我們」）開發及發布的個人旅遊記帳應用程式。如有隱私相關問題，請寄信至 <a href="mailto:mytraveledger@gmail.com">mytraveledger@gmail.com</a>。</p>
+
+  <h2>2. 應用程式處理的資料</h2>
+  <p>Travel Ledger 主要用於在裝置本機管理旅遊紀錄。依您使用的功能，資料可能包括旅程名稱與日期、支出金額與幣別、分類、備註、預算、匯率資訊、收據圖片、收據品項描述、退款紀錄、應用程式設定，以及您自行輸入的其他旅遊資料。</p>
+  <p>除非有適當理由及權限，請勿輸入他人的個人資料。除非確有必要，請避免在收據圖片或備註中加入敏感個人資料。</p>
+
+  <h2>3. 本機儲存與權限</h2>
+  <p>旅遊紀錄會儲存在您的裝置，以支援應用程式的本機功能。當您選擇拍攝或挑選收據時，應用程式可能會要求使用相機或存取照片／媒體／檔案。正式發布前，須依實際版本確認 Android 權限名稱及圖片儲存位置。</p>
+  <p>收據圖片可能與旅程及支出資料分開儲存。應用程式的備份／匯出功能可能不包含收據圖片檔案；請以實際安裝版本的驗證結果為準。</p>
+
+  <h2>4. 選用的 Gemini 收據辨識功能</h2>
+  <p>若您選擇使用選用的 Gemini 收據辨識功能，收據圖片及／或從圖片擷取的資訊可能會透過 Gemini API 傳送給 Google。此功能用於協助辨識收據內容，並非手動記帳的必要功能。</p>
+  <p>您可能需要提供自己的 Google／Gemini API 金鑰，以驗證此選用功能的請求。正式發布前，須確認金鑰在裝置上的實際儲存方式及位置。請勿將 API 金鑰提供給他人。</p>
+  <p>Google 會依適用於 Gemini API 服務及您的帳戶或使用方案的條款與隱私政策處理傳送的資料。Google 條款可能區分免費及付費服務，並對提示內容、圖片及回覆採取不同處理方式。使用前請閱讀 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 附加條款</a>及 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。使用免費服務時，請勿提交敏感、機密或高度個人化資訊。</p>
+  <p>本政策定稿前，開發者必須確認 Gemini 服務的適用資格、資料處理方案、API 實際傳送內容、保留方式，以及圖片上傳前顯示的應用程式內告知與同意流程。傳送收據內容給 Google 前，應清楚說明資料傳輸情形，並取得適用法律要求的同意。</p>
+
+  <h2>5. 備份與匯出</h2>
+  <p>應用程式提供本機資料備份／還原及 CSV／Excel 匯出功能。您可自行選擇是否儲存匯出檔案及其目的地。透過 Android 檔案選擇器或其他目的地儲存的檔案，亦受該儲存服務提供者的條款及隱私政策規範。</p>
+  <p>目前設計中的 JSON 資料備份不包含收據圖片檔案。正式發布前，須確認各種備份及匯出格式的實際內容。您有責任妥善保管匯出檔案。</p>
+
+  <h2>6. 資料接收者與跨境處理</h2>
+  <p>除非您主動使用會將資料傳出裝置的功能或流程，否則我們不會刻意接收儲存在您裝置本機的旅遊紀錄。若您使用 Gemini 收據辨識功能，相關圖片或擷取內容會傳送給 Google 處理。Google 可能依其適用條款及隱私政策，在台灣以外的地區處理資料。</p>
+  <p>正式發布版本若包含其他網路服務、SDK、當機回報、分析、廣告程式庫或第三方資料處理者，必須在發布前於此列明。完成稽核前，不應將「本應用程式沒有分析、廣告或其他第三方資料分享」視為已確認的聲明。</p>
+
+  <h2>7. 資料保存與刪除</h2>
+  <p>儲存在裝置本機的資料會持續保留，直到您透過應用程式或裝置提供的控制功能刪除，或解除安裝應用程式。解除安裝可能會移除應用程式私有資料，但不一定會刪除您先前匯出或另存的檔案。正式發布前，須確認實際版本的刪除行為，包括收據圖片清理及 Android 備份行為。</p>
+  <p>您匯出的檔案不再由應用程式直接管理。如不再需要保留，請至當初儲存的位置刪除副本。</p>
+
+  <h2>8. 您的隱私權利與聯絡方式</h2>
+  <p>依適用法律，您可能有權詢問是否持有個人資料、要求查閱或複製、要求更正、要求停止蒐集／處理／利用，或要求刪除。由於大部分紀錄設計為保存在您的裝置，您也可以直接透過應用程式及裝置管理或刪除資料。如有隱私權請求或疑問，請聯絡 <a href="mailto:mytraveledger@gmail.com">mytraveledger@gmail.com</a>。</p>
+
+  <h2>9. 資訊安全</h2>
+  <p>我們會依應用程式設計採取合理措施，但無法保證任何裝置、檔案或傳輸方式絕對安全。請妥善保護您的裝置、螢幕鎖定、匯出檔案及 API 金鑰，並避免透過不可信任的目的地分享備份或收據。</p>
+
+  <h2>10. 兒童</h2>
+  <p>Travel Ledger 並非專為兒童設計。如您認為兒童以可能引起隱私疑慮的方式提供個人資料，請與我們聯絡。</p>
+
+  <h2>11. 政策變更</h2>
+  <p>當應用程式功能、使用服務或法律要求有所變更時，我們可能更新本政策。正式發布版本將標示生效日或修訂日期；重大變更亦應透過適當的應用程式內通知或版本公告告知使用者。</p>
+
+  <h2>12. 聯絡方式</h2>
+  <p>Kevin Wang<br>電子郵件：<a href="mailto:mytraveledger@gmail.com">mytraveledger@gmail.com</a></p>
+</body>
+</html>
